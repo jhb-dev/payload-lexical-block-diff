@@ -4,8 +4,7 @@ Render custom Payload CMS **Lexical blocks** in the admin **version diff view**
 as readable, field-by-field HTML — instead of showing only the block name/slug.
 
 > Companion code for the blog post *"A custom Lexical DiffComponent for Payload
-> CMS"*. Copy the files into your own project — this repo is not (yet) published
-> as an npm package.
+> CMS"*. Copy the files into your own project and adjust as needed.
 
 ## The problem
 
